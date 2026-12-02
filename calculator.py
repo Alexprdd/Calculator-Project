@@ -1,3 +1,5 @@
+# SCCM4910 lab project - a four-operation calculator
+
 def add(a, b):
 	return a + b
 
@@ -11,6 +13,8 @@ def divide(a, b):
 	return a / b
 
 def CircleArea(radius):
+    if radius < 0:
+        return "Error"
     return 3.14 * radius * radius
 
 def main():
