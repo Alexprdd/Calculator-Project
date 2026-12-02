@@ -11,7 +11,7 @@ def divide(a, b):
 	return a / b
 
 def CircleArea(radius):
-    return 0
+    return 3.14 * radius * radius
 
 def main():
 	while True:
