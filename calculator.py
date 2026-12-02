@@ -10,6 +10,9 @@ def multiply(a, b):
 def divide(a, b):
 	return a / b
 
+def CircleArea(radius):
+    return 0
+
 def main():
 	while True:
 		a = float(input("First number: "))

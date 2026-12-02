@@ -1,3 +1,4 @@
+import calculator
 from calculator import add, subtract, multiply, divide
 
 def test_add():
@@ -16,3 +17,6 @@ def test_divide_uneven():
 	a, b = 5, 2
 	result = divide(a, b)
 	assert result == 2.5
+
+def test_circle_area():
+    assert calculator.CircleArea(2) == 12.56
