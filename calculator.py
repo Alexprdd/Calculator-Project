@@ -13,10 +13,9 @@ def divide(a, b):
 	return a / b
 
 def CircleArea(radius):
-    if radius >= 0:
-        return 3.14 * radius * radius
-    else:
-        return "NaN"
+    if radius < 0:
+        return "Error"
+    return 3.14 * radius * radius
 
 def main():
 	while True:
